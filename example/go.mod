@@ -14,11 +14,13 @@ require (
 	google.golang.org/protobuf v1.36.12
 )
 
+require github.com/alicebob/miniredis/v2 v2.41.0 // indirect
+
 replace github.com/abema/crema/ext/madvfree => ../ext/madvfree
 
 require (
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/dgraph-io/ristretto/v2 v2.4.2
 	github.com/dustin/go-humanize v1.0.1 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )
